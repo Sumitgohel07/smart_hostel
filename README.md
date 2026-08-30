@@ -13,6 +13,17 @@ A Smart Hostel Management System developed as a **Semester 3 academic project** 
 
 ---
 
+## 🔑 Admin Demo Login
+
+| Field | Value |
+|--------|-------|
+| **Username** | `admin` |
+| **Password** | `admin123` |
+
+> Use these credentials to access the admin dashboard.
+
+---
+
 ## ✨ Features
 
 - 👨‍🎓 Student Management
@@ -49,7 +60,7 @@ git clone https://github.com/Sumitgohel07/smart_hostel.git
 cd smart_hostel
 ```
 
-Install dependencies and run the application.
+Install the required dependencies and run the application.
 
 ---
 
