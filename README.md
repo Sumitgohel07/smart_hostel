@@ -1,12 +1,15 @@
 # 🏨 Smart Hostel
 
-A Smart Hostel Management System developed as an academic **Semester 3 project** to simplify hostel administration through student, room, and complaint management.
+[![Live Demo](https://img.shields.io/badge/Live-Demo-00C853?style=for-the-badge)](https://smart-hostel-dz8v.onrender.com/)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Render](https://img.shields.io/badge/Deploy-Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
-## 📌 Overview
+A Smart Hostel Management System developed as a **Semester 3 academic project** to simplify hostel administration through student, room, fee, and complaint management.
 
-Smart Hostel is a hostel management application designed to organize day-to-day hostel operations. It includes modules for managing student records, room allocation, complaints, and administrative activities.
+## 🌐 Live Demo
 
-> **Project Type:** Semester 3 Academic Project
+**🔗 https://smart-hostel-dz8v.onrender.com/**
 
 ---
 
@@ -14,9 +17,11 @@ Smart Hostel is a hostel management application designed to organize day-to-day 
 
 - 👨‍🎓 Student Management
 - 🛏️ Room Allocation
-- 📝 Complaint Management
-- 👤 Admin Dashboard
-- 🔍 Search & Record Management
+- 💰 Fee Management
+- 📝 Complaint System
+- 📢 Notice Board
+- 👤 Role-Based Login (Admin & Student)
+- 📊 Reports & Vacancy Tracking
 
 ---
 
@@ -24,67 +29,54 @@ Smart Hostel is a hostel management application designed to organize day-to-day 
 
 | Technology | Purpose |
 |------------|---------|
-| Python | Core Programming |
+| Python | Backend |
 | SQL | Database |
 | Git | Version Control |
+| Render | Deployment |
 
 ---
 
 ## 👨‍💻 My Contribution
 
-Although this was submitted as a semester project, I completed the majority of the implementation and project integration. I also used AI-assisted development tools to accelerate coding while understanding and validating the overall project structure and functionality.
-
----
-
-## 📂 Project Structure
-
-```text
-smart_hostel/
-│── src/
-│── database/
-│── assets/
-│── screenshots/
-│── README.md
-```
-
----
-
-## 🚀 Getting Started
-
-### Clone the repository
-
-```bash
-git clone https://github.com/Sumitgohel07/smart_hostel.git
-```
-
-### Open the project
-
-```bash
-cd smart_hostel
-```
-
-### Run
-
-> Add the actual run command here.
+This project was submitted as a Semester 3 academic project. I completed the majority of the implementation and project integration while using AI-assisted development tools to accelerate development and validate the overall system.
 
 ---
 
 ## 📸 Screenshots
 
-Add project screenshots inside the `screenshots/` folder.
+Add screenshots inside the `screenshots/` folder.
+
+| Dashboard | Student Panel |
+|-----------|---------------|
+| ![](screenshots/dashboard.png) | ![](screenshots/student.png) |
+
+| Complaint | Admin Panel |
+|-----------|-------------|
+| ![](screenshots/complaint.png) | ![](screenshots/admin.png) |
+
+---
+
+## 🚀 Run Locally
+
+```bash
+git clone https://github.com/Sumitgohel07/smart_hostel.git
+cd smart_hostel
+```
+
+Install dependencies and run the application.
 
 ---
 
 ## 🎯 Learning Outcomes
 
-- Database design
-- CRUD operations
-- Project architecture
-- Git workflow
-- Team collaboration
+- CRUD Operations
+- SQL Database Design
+- Authentication & Role Management
+- Team Project Workflow
+- Application Deployment on Render
 
 ---
 
 ## 📄 License
 
-This repository is shared for educational purposes.
+Educational project for learning purposes.
