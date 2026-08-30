@@ -1,12 +1,12 @@
 # 🏨 Smart Hostel
 
-A smart hostel management system developed as a **Semester 3 group project** for managing students, rooms, complaints, and hostel operations efficiently.
+A Smart Hostel Management System developed as an academic **Semester 3 project** to simplify hostel administration through student, room, and complaint management.
 
 ## 📌 Overview
 
-Smart Hostel is a desktop/web-based hostel management project that simplifies everyday hostel administration. It provides an organized way to manage student records, room allocation, complaints, and administrative tasks.
+Smart Hostel is a hostel management application designed to organize day-to-day hostel operations. It includes modules for managing student records, room allocation, complaints, and administrative activities.
 
-> **Project Type:** Semester 3 Group Project
+> **Project Type:** Semester 3 Academic Project
 
 ---
 
@@ -28,7 +28,11 @@ Smart Hostel is a desktop/web-based hostel management project that simplifies ev
 | SQL | Database |
 | Git | Version Control |
 
-> Replace or add technologies if your project uses more.
+---
+
+## 👨‍💻 My Contribution
+
+Although this was submitted as a semester project, I completed the majority of the implementation and project integration. I also used AI-assisted development tools to accelerate coding while understanding and validating the overall project structure and functionality.
 
 ---
 
@@ -67,32 +71,20 @@ cd smart_hostel
 
 ## 📸 Screenshots
 
-| Dashboard | Student Module |
-|-----------|----------------|
-| Add image | Add image |
-
----
-
-## 👥 Team
-
-- Sumit Gohel
-- TODO: Team Member
-- TODO: Team Member
-- TODO: Team Member
+Add project screenshots inside the `screenshots/` folder.
 
 ---
 
 ## 🎯 Learning Outcomes
 
-This project helped us understand:
-
 - Database design
 - CRUD operations
-- Team collaboration using Git
-- Software development workflow
+- Project architecture
+- Git workflow
+- Team collaboration
 
 ---
 
 ## 📄 License
 
-This project is created for educational purposes.
+This repository is shared for educational purposes.
