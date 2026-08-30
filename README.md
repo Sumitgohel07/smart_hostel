@@ -18,7 +18,7 @@ A Smart Hostel Management System developed as a **Semester 3 academic project** 
 | Field | Value |
 |--------|-------|
 | **Username** | `admin` |
-| **Password** | `admin123` |
+| **Password** | `admin` |
 
 > Use these credentials to access the admin dashboard.
 
