@@ -42,20 +42,6 @@ This project was submitted as a Semester 3 academic project. I completed the maj
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots inside the `screenshots/` folder.
-
-| Dashboard | Student Panel |
-|-----------|---------------|
-| ![](screenshots/dashboard.png) | ![](screenshots/student.png) |
-
-| Complaint | Admin Panel |
-|-----------|-------------|
-| ![](screenshots/complaint.png) | ![](screenshots/admin.png) |
-
----
-
 ## 🚀 Run Locally
 
 ```bash
