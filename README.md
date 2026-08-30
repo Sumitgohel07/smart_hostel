@@ -1,52 +1,98 @@
-# 🏨 Smart Hostel Management System
+# 🏨 Smart Hostel
 
-![GitHub repo size](https://img.shields.io/github/repo-size/Sumitgohel07/smart_hostel)
-![GitHub stars](https://img.shields.io/github/stars/Sumitgohel07/smart_hostel?style=social)
-![GitHub forks](https://img.shields.io/github/forks/Sumitgohel07/smart_hostel?style=social)
+A smart hostel management system developed as a **Semester 3 group project** for managing students, rooms, complaints, and hostel operations efficiently.
 
-![PYTHON](https://img.shields.io/badge/Backend-Python-Green)
-![HTML](https://img.shields.io/badge/Frontend-HTML-orange)
-![CSS](https://img.shields.io/badge/Style-CSS-blue)
-![JavaScript](https://img.shields.io/badge/Language-JavaScript-yellow)
-![Responsive](https://img.shields.io/badge/UI-Responsive-green)
+## 📌 Overview
+
+Smart Hostel is a desktop/web-based hostel management project that simplifies everyday hostel administration. It provides an organized way to manage student records, room allocation, complaints, and administrative tasks.
+
+> **Project Type:** Semester 3 Group Project
 
 ---
 
-## 📌 Project Overview
-Smart Hostel Management System is a web-based project designed to simplify hostel management tasks like student records, room allocation, and administrative operations.
+## ✨ Features
 
----
-
-## 🚀 Features
-- Student registration
-- Room allocation
-- Hostel record management
-- Clean and responsive UI
-- Easy navigation for admin
+- 👨‍🎓 Student Management
+- 🛏️ Room Allocation
+- 📝 Complaint Management
+- 👤 Admin Dashboard
+- 🔍 Search & Record Management
 
 ---
 
 ## 🛠️ Tech Stack
-- HTML
-- CSS
-- JavaScript
-- Python
+
+| Technology | Purpose |
+|------------|---------|
+| Python | Core Programming |
+| SQL | Database |
+| Git | Version Control |
+
+> Replace or add technologies if your project uses more.
 
 ---
 
-## ⚙️ Installation
+## 📂 Project Structure
 
-Clone the repository:
+```text
+smart_hostel/
+│── src/
+│── database/
+│── assets/
+│── screenshots/
+│── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
 
 ```bash
 git clone https://github.com/Sumitgohel07/smart_hostel.git
 ```
 
-Open the project folder and run the HTML file in your browser.
+### Open the project
+
+```bash
+cd smart_hostel
+```
+
+### Run
+
+> Add the actual run command here.
 
 ---
 
-## 👨‍💻 Author
-**Sumit Gohel**
+## 📸 Screenshots
 
-GitHub: https://github.com/Sumitgohel07
+| Dashboard | Student Module |
+|-----------|----------------|
+| Add image | Add image |
+
+---
+
+## 👥 Team
+
+- Sumit Gohel
+- TODO: Team Member
+- TODO: Team Member
+- TODO: Team Member
+
+---
+
+## 🎯 Learning Outcomes
+
+This project helped us understand:
+
+- Database design
+- CRUD operations
+- Team collaboration using Git
+- Software development workflow
+
+---
+
+## 📄 License
+
+This project is created for educational purposes.
